@@ -24,15 +24,6 @@
     },
     "planlagtetømninger": [
         {
-            "dato": "2026-12-02T00:00:00Z",
-            "fraktioner": [
-                "Glas",
-                "Metal",
-                "Mad- og drikkekartoner",
-                "Plast"
-            ]
-        },
-        {
             "dato": "2026-12-03T00:00:00Z",
             "fraktioner": [
                 "Restaffald",
