@@ -24,13 +24,6 @@
     },
     "planlagtetømninger": [
         {
-            "dato": "2026-12-03T00:00:00Z",
-            "fraktioner": [
-                "Restaffald",
-                "Madaffald"
-            ]
-        },
-        {
             "dato": "2026-12-11T00:00:00Z",
             "fraktioner": [
                 "Pap",
