@@ -24,14 +24,6 @@
     },
     "planlagtetømninger": [
         {
-            "dato": "2026-12-11T00:00:00Z",
-            "fraktioner": [
-                "Pap",
-                "Papir",
-                "Tekstilaffald"
-            ]
-        },
-        {
             "dato": "2026-12-17T00:00:00Z",
             "fraktioner": [
                 "Restaffald",
