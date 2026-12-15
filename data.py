@@ -36,16 +36,6 @@ birthdays: List[BirthdayEntry] = [
     "number": 10
   },
   {
-    "date": "2024-03-10",
-    "name": "Lara",
-    "number": 4
-  },
-  {
-    "date": "2024-03-17",
-    "name": "Louise",
-    "number": 4
-  },
-  {
     "date": "2024-03-21",
     "name": "Carl",
     "number": 9
@@ -74,11 +64,6 @@ birthdays: List[BirthdayEntry] = [
     "date": "2024-04-16",
     "name": "Finn",
     "number": 11
-  },
-  {
-    "date": "2024-04-21",
-    "name": "Christian",
-    "number": 4
   },
   {
     "date": "2024-05-06",
@@ -177,11 +162,6 @@ birthdays: List[BirthdayEntry] = [
     "number": 11
   },
   {
-    "date": "2024-10-01",
-    "name": "Marie",
-    "number": 4
-  },
-  {
     "date": "2024-10-02",
     "name": "Tom",
     "number": 14
@@ -200,11 +180,6 @@ birthdays: List[BirthdayEntry] = [
     "date": "2024-11-27",
     "name": "Anika",
     "number": 16
-  },
-  {
-    "date": "2024-12-16",
-    "name": "Rasmus",
-    "number": 4
   },
   {
     "date": "2024-12-18",
