@@ -190,6 +190,21 @@ birthdays: List[BirthdayEntry] = [
     "date": "2024-12-30",
     "name": "Aage",
     "number": 7
+  },
+  {
+    "date": "2026-10-03",
+    "name": "Fie",
+    "number": 4
+  },
+  {
+    "date": "2026-09-06",
+    "name": "Jimmi",
+    "number": 4
+  },
+  {
+    "date": "2026-05-26",
+    "name": "Anker",
+    "number": 4
   }
 ]
 
